@@ -94,19 +94,12 @@ function getGameWithScene(game) {
 // =====================================================
 
 const queHayDeNuevo = `
-Hola viajero, no hay ningun update por ahora, sigue jugando tranquilo.
-
-Recuerda que hemos añadido:
-- nuevo juego
-- cosas en desarrollo
-- mejoras a la web
-- avatares
-- reportes
-- monedas
-- entre otras cosas
-
-Si al abrir el juego sale que lo reinstales, es por una actualizacion.
-Por ahora no hay nada.
+Buenas, buenas, la 2.0 ya ha lelgado:
+- interfaz de usuario custom con las pistas
+- mejora del editor
+- sistema de bloques
+- neuvo juego
+- secretos...
 `;
 
 const actualizacionProgramada = false;
