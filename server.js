@@ -98,7 +98,7 @@ Buenas, buenas, la 2.0 ya ha lelgado:
 - interfaz de usuario custom con las pistas
 - mejora del editor
 - sistema de bloques
-- neuvo juego
+- nuevo juego
 - secretos...
 `;
 
