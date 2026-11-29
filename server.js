@@ -94,7 +94,7 @@ function getGameWithScene(game) {
 // =====================================================
 
 const queHayDeNuevo = `
-Buenas, buenas, la 2.0 ya ha lelgado:
+Buenas, buenas, la 2.0 ya ha llegado:
 - interfaz de usuario custom con las pistas
 - mejora del editor
 - sistema de bloques
